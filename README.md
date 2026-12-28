@@ -51,6 +51,7 @@ It installs programs from the command line with a minimal amount of friction.
   - [wangzq/scoop-bucket](https://github.com/wangzq/scoop-bucket)
   - [liaoya/scoop-bucket](https://github.com/liaoya/scoop-bucket)
   - [Sysinternals](https://github.com/Ash258/Scoop-Sysinternals)
+  - [Mine-FNL](https://github.com/Mine-FNL/scoop-bucket)
 
 - Related Projects
   - [concfg](https://github.com/lukesampson/concfg)
